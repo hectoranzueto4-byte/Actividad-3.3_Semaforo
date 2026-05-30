@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+
+<VBox alignment="CENTER" spacing="0.0" style="-fx-background-color: #ecf0f1;" xmlns="http://javafx.com" xmlns:fx="http://javafx.com" fx:controller="com.yazidsistems.app.semaforo.MainController">
+    <children>
+        <!-- Cuerpo del semáforo -->
+        <VBox alignment="CENTER" spacing="15.0" style="-fx-background-color: #2c3e50; -fx-padding: 20; -fx-background-radius: 15;">
+            <children>
+                <Circle fx:id="luzRoja" radius="40.0" fill="GRAY" />
+                <Circle fx:id="luzAmarilla" radius="40.0" fill="GRAY" />
+                <Circle fx:id="luzVerde" radius="40.0" fill="GRAY" />
+            </children>
+        </VBox>
+        <!-- Poste del semáforo -->
+        <Rectangle width="15.0" height="150.0" fill="#7f8c8d" />
+    </children>
+</VBox>
